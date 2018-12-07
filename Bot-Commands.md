@@ -87,7 +87,9 @@
 * flip              `Flips a coin... or a user.`
 * urban             `Urban Dictionary search`
 #### Reaction Commands
-
+f
+hug
+slap
 #### Misc. Commands
 * hitbox            `Checks if hitbox stream is online`
 * mixer             `Checks if mixer stream is online`
